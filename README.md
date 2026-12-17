@@ -64,5 +64,127 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Biomed MCP is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://biomedmcp.com/?ref=apisio
+Biomed MCP provides a medical data API and MCP server for AI agents, offering access to journal articles, clinical trial records, US drug labels with warnings, chemical compound data, and academic papers with citations. The service enables AI assistants to retrieve and cite authoritative medical information, supporting use cases in research, healthcare applications, and knowledge‑base augmentation. Free tier includes 1,000 credits per month, with paid options for higher volume.
+
+**Areas:** Company · Medical · Data · API · MCP
+
+## Biomed MCP on APIs.io
+
+Everything profiled for Biomed MCP is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/biomedmcp-com/](https://apis.io/providers/biomedmcp-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [Biomed MCP Biomed API](https://apis.io/apis/biomedmcp-com/biomedmcp-com-biomed-api/) — Biomedicine: Clinical trials, drugs, medical literature and compounds.
+- [Biomed MCP Feedback API](https://apis.io/apis/biomedmcp-com/biomedmcp-com-feedback-api/) — Feedback: Report problems or ask for new data.
+- [Biomed MCP Papers API](https://apis.io/apis/biomedmcp-com/biomedmcp-com-papers-api/) — Papers: Academic papers, with authors, abstracts, citations and free full text when it exists.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Biomed MCP Agentic Access](https://apis.io/agentic-access/biomedmcp-com/biomedmcp-com-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Biomedmcp Com Context](https://apis.io/jsonld/biomedmcp-com/biomedmcp-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Biomed MCP API Rules](https://apis.io/rules/biomedmcp-com/biomedmcp-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Biomed MCP Authentication](https://apis.io/security/biomedmcp-com/biomedmcp-com-authentication/)
+- [Biomed MCP Domain Security](https://apis.io/security/biomedmcp-com/biomedmcp-com-domain-security/)
+- [Biomed MCP Vulnerability Disclosure](https://apis.io/security/biomedmcp-com/biomedmcp-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Biomed MCP Plans Pricing](https://apis.io/plans/biomedmcp-com/biomedmcp-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://biomedmcp.com/?ref=apisio)
+- [Documentation](https://biomedmcp.com/docs)
+- [Getting started](https://biomedmcp.com/connect)
+- [API reference](https://biomedmcp.com/openapi.json)
+- [Pricing](https://biomedmcp.com/pricing)
+- [Sign up](https://biomedmcp.com/login?from=nav)
+- [Blog](https://biomedmcp.com/blog)
+- [Terms of service](https://biomedmcp.com/terms)
+- [Privacy policy](https://biomedmcp.com/privacy)
+- [Status](https://biomedmcp.com/status)
+
+## API Evangelist rating
+
+**Kin Score 58.1** — strong · rubric 0.30.0 · scored 2026-12-16
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 59.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 42.9 |
+| Access clarity | 59.1 |
+
+**Agent readiness 50.6** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 24.2** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/biomedmcp-com/](https://apis.io/providers/biomedmcp-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Biomed MCP: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/biomedmcp-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
